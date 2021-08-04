@@ -16,7 +16,7 @@ An identifier that is deterministically generated from and embedded in the conte
 1. Hash the *identifiable basis*.
 1. Compare the hash value to the SAID. If they are equal, then the SAID identifies the *claimed saidified data*. 
 
-SAID algorithms may differ in certain details:
+### Differences in SAID algorthms manifest in the following choices
 
 * how data is canonicalized
 * which hash algorithm is used
