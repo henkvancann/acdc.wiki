@@ -24,3 +24,6 @@ An identifier that is deterministically generated from and embedded in the conte
 * how the bytes produced by the hash algorithm are encoded
 * how the SAID value is formatted
 
+### Notation
+
+A terse way to describe a SAID and its data is to write a tuple that consists of field names in canonical order, where the field containing the SAID itslef is marked by the prefix `said=`. For example, the saidification of a simple `ContactInfo` data structure might be given as `(name, address, phone, email, said=id)`.
