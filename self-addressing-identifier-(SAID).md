@@ -26,4 +26,4 @@ An identifier that is deterministically generated from and embedded in the conte
 
 ### Notation
 
-A terse way to describe a SAID and its data is to write a tuple that consists of field names in canonical order, where the field containing the SAID itslef is marked by the prefix `said=`. For example, the saidification of a simple `ContactInfo` data structure might be given as `(name, address, phone, email, said=id)`.
+A terse way to describe a SAID and its data is to write an expression that consists of the token `SAID` followed by a token with field names in canonical order, where the field containing the SAID itsef is marked by the suffix `=said`. For example, the saidification of a simple `ContactInfo` data structure might be given as `SAID(name, address, phone, email, id=said)`.
