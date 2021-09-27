@@ -1,1 +1,1 @@
-Welcome to the acdc-tf-terms wiki!
+Welcome to the acdc-terms wiki!
