@@ -21,6 +21,8 @@ Validation is done based on [BADA](#best-available-data-acceptance-mechanism) Mo
 
 ## High-end definition
 
+![](https://hackmd.io/_uploads/H13bNyPiq.png)
+
 From the [IETF draft specification](https://datatracker.ietf.org/doc/html/draft-ssmith-oobi):
  
 An Out-Of-Band Introduction (OOBI) provides a discovery mechanism that associates a given URI or URL with a given AID ([autonomic identifier](autonomic-identifier-(AID)) or [self-addressing identifier (SAID)](self-addressing-identifier-(SAID))). The URI provided by an OOBI acts as a service endpoint for the discovery of verifiable information about the AID or SAID. As such an OOBI itself is not trusted but must be verified.  
