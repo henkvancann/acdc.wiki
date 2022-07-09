@@ -13,5 +13,5 @@ The primary purpose of tracing the provenance of an object or entity is normally
 
 Authentic chained data containers establish provenance in two ways:
 - historic documentation of cryptographic verifiable key states and data consistency (result: secure attribution)
-- historic documentation of [credentials](credentials) (result: veracity)
+- historic documentation of [credentials](credentials) (result: attested [veracity](veracity))
 (_@henkvancann_)
