@@ -12,3 +12,7 @@ _Proof of authorship_ and [proof of authority](proof-of-authority) are integrate
 - A proof-of-`authority` may be used to provide verifiable authorizations or permissions or rights or credentials. A chained (treed) proof-of-authority enables delegation of authority and delegated authorizations.
 These proofs of authorship and/or authority provide provenance of an ACDC itself and by association any data that is so conveyed.\
 ([source](https://github.com/trustoverip/tswg-acdc-specification/blob/main/draft-ssmith-acdc.md#introduction))
+
+### Example APC : book rights sold
+
+The data contained in an ACDC is a book written by Terlalu Bonito; the ACDC also contains anchoring digest, signed by the author at publishing date. Terlalu has sold all rights to publish the book to Liz Smiley The ownership of the book matches the current [control](controller) over the book and its digital twin: the proof of authority by the chain of ACDCs.
