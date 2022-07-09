@@ -7,4 +7,4 @@ For example, a [signature](https://en.wikipedia.org/wiki/Signature) constitutes 
 
 ## ACDC and proofs
 
-_Proof of authorship_ and [proof of authority](proof of authority) are integrated in ACDCs.
+_Proof of authorship_ and [proof of authority](proof-of-authority) are integrated in ACDCs.
