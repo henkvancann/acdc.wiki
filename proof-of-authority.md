@@ -1,6 +1,6 @@
 ## Definition
 
-Proof that somebody or something has certain rights or permissions. It's about _data_. Whereas [proof of authoship](proof-of-authorship) is about _data_ and its original creator.\
+Proof that somebody or something has certain rights or permissions. It's about _data_. Whereas [proof of authorship](proof-of-authorship) is about _data_ and its original creator.\
 A proof-of-authority provides verifiable authorizations or permissions or rights or credentials.
 
 ## ACDC and proofs
