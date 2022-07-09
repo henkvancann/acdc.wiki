@@ -5,7 +5,7 @@
 
 Validator and verifier are synonyms for our purposes.
 
-A `validator` in [KERI](key-event-receipt-infrastructure-(KERI)) and [ACDC](authentic-chained-data-container-(ACDC))is anybody that wants to establish control-authority over an identifier, created by the controller of the identifier. Validators verify the log, they apply duplicity detection or they leverage somebody else's duplicity detection or apply any other logic so they can say "Yes, these are events I can trust".
+A `validator` in [KERI](key-event-receipt-infrastructure-(KERI)) and [ACDC](authentic-chained-data-container-(ACDC)) is anybody that wants to establish control-authority over an identifier, created by the controller of the identifier. Validators verify the log, they apply duplicity detection or they leverage somebody else's duplicity detection or apply any other logic so they can say "Yes, these are events I can trust".
 
 ## Example
 
