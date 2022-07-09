@@ -23,6 +23,6 @@ Validation is done based on [BADA](#best-available-data-acceptance-mechanism) Mo
 
 From the [IETF draft specification](https://datatracker.ietf.org/doc/html/draft-ssmith-oobi):
  
-An Out-Of-Band Introduction (OOBI) provides a discovery mechanism that associates a given URI or URL with a given AID ([autonomic identifier](autonomic-identifier-(AID)) or [self-addressing identifier (SAID)](self-addressing-identifier-(SAID)). The URI provided by an OOBI acts as a service endpoint for the discovery of verifiable information about the AID or SAID. As such an OOBI itself is not trusted but must be verified.  
+An Out-Of-Band Introduction (OOBI) provides a discovery mechanism that associates a given URI or URL with a given AID ([autonomic identifier](autonomic-identifier-(AID)) or [self-addressing identifier (SAID)](self-addressing-identifier-(SAID))). The URI provided by an OOBI acts as a service endpoint for the discovery of verifiable information about the AID or SAID. As such an OOBI itself is not trusted but must be verified.  
 To clarify, any information obtained from the service endpoint provided in the OOBI must be verified by some other mechanism.  An OOBI, however, enables any internet and web search infrastructure to act as an out-of-band infrastructure to discover information that is verified using an in-band mechanism or protocol.
 The primary in-band verification protocol is [KERI](key-event-receipt-infrastructure-(KERI)).
