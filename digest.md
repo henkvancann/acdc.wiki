@@ -1,4 +1,5 @@
-## verifiable cryptographic commitment
+## Definition
+verifiable cryptographic commitment
 
 From Wikipedia ([Source](https://en.wikipedia.org/wiki/Cryptographic_hash_function)):
 
