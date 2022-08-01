@@ -1,0 +1,2 @@
+## Definition
+entity that may receive, verify, and store key events for an identifier. Each witness controls its own identifier used to sign key event messages, controller is a special case of witness.
