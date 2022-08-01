@@ -1,1 +1,4 @@
-See [validator](validator), we consider `validator` and `verifier` being synonyms.
+## Definition
+cryptographically verifies signature(s) on an event message.
+
+Notice the subtile difference between [validator](validator) and verifier.
