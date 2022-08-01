@@ -1,5 +1,5 @@
 ## Definition
-verifiable cryptographic commitment
+verifiable cryptographic commitment. It's a collision resistant hash of content.
 
 From Wikipedia ([Source](https://en.wikipedia.org/wiki/Cryptographic_hash_function)):
 
