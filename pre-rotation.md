@@ -1,5 +1,5 @@
 ## Definition
-commitment to next rotated key set in previous rotation or inception event
+commitment to next rotated key set in previous rotation or inception event.
 
 ### 
 It is a new invention in KERI. Pre-rotation is a cryptographical commitment (a hash) to the next private key in the rotation-scheme.\
