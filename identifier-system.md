@@ -1,5 +1,11 @@
 ## Definition
-The properties of an _identifier system_:
+a system for uniquely identifying (public) identities
+
+### Example identifier system
+The International Standard Name Identifier (ISNI) is an identifier system for uniquely identifying the public identities of contributors to media content such as books, television programmes, and newspaper articles. Such an identifier consists of 16 digits. It can optionally be displayed as divided into four blocks.
+More info on [Wikipedia page](https://en.wikipedia.org/wiki/International_Standard_Name_Identifier)
+
+### The properties of an identifier system:
 
 1. Completeness. Every unique object must be assigned an identifier.
 2. Uniqueness. Each identifier is a unique sequence.
@@ -14,3 +20,9 @@ The properties of an _identifier system_:
 11. Centrality. The subject's identifier is the central "key" to which every event for the subject is attached.
 12. Autonomy. An identifier system has a life of its own.\
 By (_@henkvancann_) based on this [source](https://www.sciencedirect.com/topics/computer-science/identifier-system)
+
+### Relationship with KERI / ACDC plus example vLEI
+KERI is an thin-layered identifier system generator, offering globally portable identifiers, secure attribution to their root-of-trust, and chained verifiable credential containers (ACDC) to them.\
+#### A first implementation of KERI and ACDC has been at GLEIF (.org)
+Verifiable Credentials (VCs) and the emerging role of the LEI: Verifiable Credentials are digitally signed credentials that are not only tamper-resistant but capable of being verified in decentralized manner. vLEIs are based on the Trust over IP Authentic Chained Data Container (ACDC) specification (based on the Key Event Receipt Infrastructure (KERI) protocol ([github.com/WebOfTrust/keri](http://github.com/WebOfTrust/keri)), both Internet Engineering Task Force (IETF) draft specifications).\
+Verifiable Credentials are digitally signed credentials that are not only tamper-resistant but capable of being verified in decentralized manner. vLEIs are based on the Trust over IP Authentic Chained Data Container (ACDC) specification (based on the Key Event Receipt Infrastructure (KERI) protocol ([github.com/WebOfTrust/keri](http://github.com/WebOfTrust/keri)), both Internet Engineering Task Force (IETF) draft specifications).
