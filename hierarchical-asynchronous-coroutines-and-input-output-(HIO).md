@@ -6,4 +6,4 @@ It's Rich Flow Based Programming Hierarchical Structured Concurrency with Asynch
 HIO builds on very early work on hierarchical structured concurrency with lifecycle contexts from [ioflo](https://ioflo.com/), [ioflo github](https://github.com/ioflo/ioflo), and [ioflo manuals](https://github.com/ioflo/ioflo_manuals).
 
 ### More info on Github
-[Repo iflo hio](https://github.com/ioflo/hio)
+[Repo ioflo hio](https://github.com/ioflo/hio)
