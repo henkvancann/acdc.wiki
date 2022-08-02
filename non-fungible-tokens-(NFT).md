@@ -13,7 +13,7 @@ There's nothing "non fungible" to a Non-fungible Token in our perspective. It's 
 - transferability fault : you need a transaction to transfer ownership on the host blockchain, controlling keys can't be rotated
 - monitization fault : there's no good reason whatsoever to mingle the value aspect and the uniqueness property of a digital asset, and unfortunately that's what NFTs are doing.
 
-Because uniqueness tokenization, done the right is to be praised, **it's recommended to look into KERI identifiers and ACDC veracity claims to support the value of the identifiers**, whose monetary value can be recorded elsewhere and separate from the identifier system. Key (pre-)rotation can transfer ownership of a unique digital asset without the need of a transaction in a blockchain.
+Because uniqueness tokenization "done right" is to be praised, **it's recommended to look into KERI identifiers and ACDC veracity claims to support the value of the identifiers**, whose monetary value can be recorded elsewhere and separate from the identifier system. Key (pre-)rotation can transfer ownership of a unique digital asset without the need of a transaction in a blockchain.
 
 ### Asset backing
 Sometimes and NFT doesn't only uniquely represent a digital asset. It can be the digital twin of - and is also (hopefully) backed by - a real-life asset. In this perspective KERI and ACDC are more emcompassing too, because in the KERI/ACDC case we dealing with globally portable unique digital twins, not anchored to (read `locked in`) a blockchain.
