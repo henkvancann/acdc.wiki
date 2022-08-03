@@ -10,5 +10,6 @@ The pBFT model primarily focuses on providing a practical Byzantine state machin
 The algorithm is designed to work in asynchronous systems and is optimized to be high-performance with an impressive overhead runtime and only a slight increase in latency. More on wikipedia about
 
 ### More on Wikipedia
-[Byzantine Fault](https://en.wikipedia.org/wiki/Byzantine_fault)
-[pBFT](https://en.bitcoinwiki.org/wiki/PBFT) An article that explains practical BFT [here](https://blockonomi.com/practical-byzantine-fault-tolerance/), a complete beginners guide.
+- [Byzantine Fault](https://en.wikipedia.org/wiki/Byzantine_fault)
+- [pBFT](https://en.bitcoinwiki.org/wiki/PBFT) : An article that explains practical BFT. 
+- [Here](https://blockonomi.com/practical-byzantine-fault-tolerance/)'s a complete beginners guide.
