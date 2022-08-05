@@ -7,5 +7,5 @@ In identity systems Control Authority is who controls what and that is the prima
 - deletion
 - and delegation of the **authentication factors and their relation to the identifier**.
 
-### Source of truth
+## Source of truth
 How these events are ordered and their dependence on previous operations is important. The record of these operations is the source of truth for the identity system.
