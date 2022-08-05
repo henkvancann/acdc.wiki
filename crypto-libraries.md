@@ -1,7 +1,7 @@
 ## Definition 
 Cryptography libraries deal with cryptography algorithms and have API function calls to each of the supported features. 
 
-### Selection criteria
+## Selection criteria
 Criteria to chose one or the other:
 - Open Source (most of them are)
 - Compliant with standards
