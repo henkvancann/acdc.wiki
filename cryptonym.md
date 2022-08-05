@@ -1,4 +1,6 @@
 ## Definition
+A code name, call sign or cryptonym is a [code word](https://en.wikipedia.org/wiki/Code_word_(figure_of_speech)) or name used, sometimes clandestinely, to refer to another name, word, project, or person.\
+Source [Wikipedia](https://en.wikipedia.org/wiki/Code_name)
 
 ## KERI related
 A cryptographic pseudonymous identifier represented by a string of characters derived from a random or pseudo-random secret seed or salt via a one-way cryptographic function with a sufficiently high degree of cryptographic strength (e.g. 128 bits, see appendix on [cryptographic strength](cryptographic-strength). A cryptonym is a type of primitive.\
