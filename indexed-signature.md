@@ -3,7 +3,7 @@ An indexed signature attachment is used when signing anything with a multi-key a
 Source:Philip Feairheller
 
 ## Example working
-An indexed signature attachment would look something like:\
+An indexed signature attachment would look something like:
 ```
 03.<binary signature>
 ```
