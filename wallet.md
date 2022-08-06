@@ -8,5 +8,5 @@ Signing can for example result in executing a [smart contract](https://en.wikipe
 More on source [Wikipedia](https://en.wikipedia.org/wiki/Cryptocurrency_wallet)
 
 ## KERI related
-KERI explicitly distinguishes [keychain] and [wallet]. The former being the cryptographic representation of a controlling (set of) signing keys and the latter being the functionality in KERI's wallet [Keep].
+KERI explicitly distinguishes [keychain](keychain) and [wallet](wallet). The former being the cryptographic representation of a controlling (set of) signing keys and the latter being the functionality in KERI's wallet [Keep](Keep).
 
