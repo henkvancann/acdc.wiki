@@ -4,7 +4,7 @@ Revocation is the act of [recall](https://en.wiktionary.org/wiki/recall) or [ann
 More on source [Wikipedia](https://en.wikipedia.org/wiki/Revocation)
 
 ## KERI related
-An event that revokes control authority. From that point in time the authoritative key-pairs at hand are not valid anymore.
+An event that revokes control authority over an identifier. From that point in time the authoritative key-pairs at hand are not valid anymore.
 
 ## Beware: Suspension is non-existing
 A temporary revocation of a grant or privilege is called a suspension. We don't have this type of state or event in KERI.
