@@ -6,4 +6,4 @@ Source [Sam Smith](https://github.com/WebOfTrust/ietf-keri/blob/main/draft-ssmit
 A _key event_ is data structure that consist of a header (Key Event header), a configuration section (Key Event Data spans Header and configuration) and signatures (Key event Message spans Data and signatures)\
 (_@henkvancann_)
 
-![](https://github.com/WebOfTrust/keri/blob/main/images/Key-Event.png)
+<img src="https://github.com/WebOfTrust/keri/blob/main/images/Key-Event.png" width="500">
