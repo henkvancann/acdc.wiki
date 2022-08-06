@@ -1,0 +1,12 @@
+## Definition
+A crypto wallet is a device, physical medium, program or a service which stores the [public and/or private keys](https://en.wikipedia.org/wiki/Public-key_cryptography) for [cryptocurrency](https://en.wikipedia.org/wiki/Cryptocurrency) transactions and.\
+Source [Wikipedia](https://en.wikipedia.org/wiki/Cryptocurrency_wallet)
+
+## Functions
+In addition to this basic function of **storing the keys**, a cryptocurrency wallet more often also offers the functionality of **[encrypting](https://en.wikipedia.org/wiki/Encrypting)** and/or **[signing](https://en.wikipedia.org/wiki/Digital_signature)** information.\
+Signing can for example result in executing a [smart contract](https://en.wikipedia.org/wiki/Smart_contract), a cryptocurrency transaction, [identification](https://en.wikipedia.org/wiki/Digital_signature#Authentication) or [legally signing](https://en.wikipedia.org/wiki/Electronic_signature) a 'document'.\
+More on source [Wikipedia](https://en.wikipedia.org/wiki/Cryptocurrency_wallet)
+
+## KERI related
+KERI explicitly distinguishes [keychain] and [wallet]. The former being the cryptographic representation of a controlling (set of) signing keys and the latter being the functionality in KERI's wallet [Keep].
+
