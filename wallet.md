@@ -3,7 +3,7 @@ A crypto wallet is a device, physical medium, program or a service which stores 
 Paraphrased by @henkvancann from source [Wikipedia](https://en.wikipedia.org/wiki/Cryptocurrency_wallet)
 
 ## KERI and ACDC context
-A wallet is a collection of data stores; made up of a [keystore](keystone), local and remote key event log database and credential database. So it is a superset of a keystore.\
+A wallet is a collection of data stores; made up of a [keystore](keystore), local and remote key event log database and credential database. So it is a superset of a keystore.\
 Source: Philip Feairheller.
 
 In a broader context a wallet can be seen as software and sometimes hardware that serves as a [keystore](keystore) and functionality. Keys can be private keys and public keys, and the wallet could contain hashes and pointers. Functionality can be signing, invoices (receive), send, virtual credentials, delegation, etc. This functionality is the [`agency`](agency) part of a wallet.\
