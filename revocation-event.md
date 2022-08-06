@@ -7,5 +7,5 @@ More on source [Wikipedia](https://en.wikipedia.org/wiki/Revocation)
 An event that revokes control authority. From that point in time the authoritative key-pairs at hand are not valid anymore.
 
 ## Suspension non-existing
-A temporary revocation of a grant or privilege is called a suspension.
-{TBW prio 2}
+A temporary revocation of a grant or privilege is called a suspension. We don't have this type of state or event in KERI.
+
