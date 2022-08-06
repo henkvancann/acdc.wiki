@@ -8,6 +8,6 @@ More in the [whitepaper](https://github.com/SmithSamuelM/Papers/blob/master/whit
 
 The KERI design approach is to build composable primitives instead of custom functionality that is so typical of other DKMI approaches:
 
-- transferable identifiers
-- non-transferable identifiers
+- [transferable identifiers](transferable-identifier)
+- [non-transferable identifiers](non-transferable-identifier)
 - delegated identifiers
