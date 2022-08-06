@@ -1,14 +1,18 @@
 ## Definition
+An indexed signature attachment is used when signing anything with a multi-key autonomic identifier. The index is included as part of the attachment, so a verifier knows which of the multiple public keys was used to generate a specific signature.\
+Source:Philip Feairheller
 
-They describe an object with different property keys, but a consistent type across all those keys. This rule prevents an incorrect type from being observed when a property is accessed through an indirection.\
+## Example working
+An indexed signature attachment would look something like:\
+```
+03.<binary signature>
+```
+All encoded as [qualified](qualified) [base64](base64).  A verifier would then know to use the AID’s public key located at index 3 in the list of public keys to verify the signature.\
+Source:Philip Feairheller
 
-Index signatures allow writing to any index with a compatible type.
+## Witness signatures indexed
 
-## Use case
-You have some set of keys and you want to store a value associated with the key.
+In addition, [witness](witness) signatures can also be attached as indexed signatures. So a verifier can determine which witness signed a particular [receipt](receipt). This is useful when witnesses are receipting an event and only attaching their own signature. The [controller](controller) knows which witness signed the receipt by looking up the index in their list of witnesses for that event.\
+Source:Philip Feairheller
 
-Index signatures imply the existence of any property you specifically ask for.
 
-More on source [Stackoverflow](https://stackoverflow.com/questions/58458308/what-does-a-typescript-index-signature-actually-mean)
-
-{TBW prio 1}
