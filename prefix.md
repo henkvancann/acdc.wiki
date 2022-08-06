@@ -5,3 +5,5 @@ Including the derivation code in the prefix binds the derivation process along w
 
 >An example of the prefix with a one character derivation code and a 32 byte public key encoded into a 44 character Based-64 string follows:
 `BDKrJxkcR9m5u1xs33F5pxRJP6T7hJEbhpHrUtlDdhh0`
+
+<img src=“https://github.com/WebOfTrust/keri/blob/main/images/prefix.png” alt="KERI prefix technical schematic representation" width=“600“/>
