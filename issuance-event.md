@@ -1,5 +1,5 @@
 ## Definition
+The initial transaction event log event anchored to the issuing AID’s key event log that represents the issuance of an ACDC credential.\
+Source: Philip Feairheller.
 
-In the context of ACDC it is the [inception event](inception-event) of a verifiable credential.
-
-{TBW prio 1}
+It's a sort of "[inception event](inception-event)" of a verifiable credential.
