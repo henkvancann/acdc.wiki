@@ -1,4 +1,5 @@
 ## Definition
+Control over the identifier can be transferred by rotating keys\
 {TBW prio 1}
 
 ## KERI related
