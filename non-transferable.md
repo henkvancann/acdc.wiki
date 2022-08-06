@@ -1,5 +1,6 @@
 ## Definition
-{TBW prio 1}
+Controlling keys over this identifier cannot be rotated and therefore this identifier is non-transferable to other control.\
+{TBW prio1}
 
 ## KERI related
 
