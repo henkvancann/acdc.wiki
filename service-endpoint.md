@@ -3,3 +3,5 @@ In our context we consider a **web service endpoint** which is a URL(url) at whi
 
 ## Inner working
 By referencing that URL, clients can get to operations provided by that service.
+
+Paraphrased from [source](https://study.com/academy/lesson/what-is-web-service-endpoint-definition-concept.html)
