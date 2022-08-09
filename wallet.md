@@ -17,5 +17,5 @@ More on source [Wikipedia](https://en.wikipedia.org/wiki/Cryptocurrency_wallet)
 
 ## KERI and ACDC related
 A 'wallet' in KERI would typically refer to the basic function of **storing the keys**, a wallet in ACDC is more focussed on storing [verifiable credentials (VCs)](verifiable-credential-(VC)).\
-KERI explicitly distinguishes [keystore](keystone) and [wallet](wallet); the latter being a superset of the former. [Keep](Keep) is KERI's and ACDC's wallet.
+KERI explicitly distinguishes [keystore](keystone) and [wallet](wallet); the latter being a superset of the former. [Keep](keep) is KERI's and ACDC's user interface with Keripy agent API as a back end.
 
