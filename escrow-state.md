@@ -7,6 +7,5 @@ Since the KERI protocol is fully asynchronous, there is no way to guarantee that
 To account for this asynchronous nature, implementations need to "escrow" events (store them temporarily) while waiting for other events or additional signatures to show up.   The current state of all the temporary storage locations (what events are waiting for what other information) is called the "escrow state".\
 Source: Philip Feairheller
 
-
 ## Beware
 An physical [Escrow State](https://www.answers.com/Q/What_is_an_escrow_state) that you might know from Real Estate transaction is not at all related to the one we define.
