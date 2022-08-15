@@ -1,2 +1,2 @@
 ## See
-[entity](entity@essiflab) in the **#essiflab** glossary [here](https://trustoverip.github.io/essiflab/glossary#entity).
+[entity](https://trustoverip.github.io/essiflab/glossary#entity) in the **#essiflab** glossary.
