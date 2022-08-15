@@ -1,5 +1,5 @@
 ## Definition
-digital verifiable credentials issued by (delegates) of GLEIF to prove that information about a legel entity is verifiably authentic.
+vLEIs are digital verifiable credentials issued by (delegates) of GLEIF to prove that information about a legel entity is verifiably authentic.
 
 {TBW prio1 : check definition}
 
