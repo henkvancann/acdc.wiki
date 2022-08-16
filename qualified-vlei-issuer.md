@@ -1,2 +1,2 @@
 ## Definition
-Is a authoritative role at the GLEIF organization that is mandated to issue [vLEI](vLEI) credentials to others.
+Is an authoritative role at the GLEIF organization that is mandated to issue [vLEI](vLEI) credentials to others.
