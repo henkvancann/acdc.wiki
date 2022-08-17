@@ -1,0 +1,2 @@
+## Definition
+The issuance of a Legal Entity vLEI Credentials, [OOR](OOR) vLEI Credentials and [ECR](ECR) vLEI Credentials upon receipt by the [QAR](QAR) of a Fully Signed issuance request from the [AVR](AVR)(s) of the [Legal Entity](legal-entity).
