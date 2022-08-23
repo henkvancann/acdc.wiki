@@ -1,5 +1,5 @@
 ## Definition
-A blind [OOBI](OOBI) means that you have some mechanisms in place for verifying the [AID](AID) instead of via the OOBI itself. A blind OOBI essentially a [URL](URL). It's called "blind" because the witness is not in the OOBI itself. You haves other ways of verifying the AID supplied. 
+A blind [OOBI](OOBI) means that you have some mechanisms in place for verifying the [AID](AID) instead of via the OOBI itself. A blind OOBI is essentially a [URL](URL). It's called "blind" because the witness is not in the OOBI itself. You haves other ways of verifying the AID supplied. 
 
 ## Example
 A blind OOBI through an AID that is on some witness list and has been verified to root-of-trust already. So you know the human being behind this referred AID. Because it's an AID that has a [KEL](KEL) out there, which has been securely established. So a blind OOBI makes a via-via commitment. 
