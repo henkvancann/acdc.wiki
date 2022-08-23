@@ -10,7 +10,7 @@ A natural person that you trust is an owner of an AID. Then you cryptographicall
 > "Here's my public key and here's my AID and because this in an another witness list I trust it."
 
 ## Unblind 
-A 'blind' AID becomes "unblind" when you establish a direct relationship with human being the referenced controller of the AID.
+A 'blind' AID becomes "unblind" when you establish a direct relationship with human being who controls the referenced AID. You shortcut the blind OOBI because you established a direct OOBI to the formerly reference AID.
 
 ## Why is a blind OOBI interesting
 type 2 authentication: minimise the friction
