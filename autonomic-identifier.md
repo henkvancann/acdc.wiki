@@ -7,4 +7,8 @@ A self-managing [cryptonym](cryptonymous)ous identifier that MUST be self-certif
 Source [Smith, ietf-keri draft](https://github.com/WebOfTrust/ietf-keri/blob/main/draft-ssmith-keri.md)
 
 ## Autonomic Identifier more general
-Autonomic Identifiers have been pretty well described in this piece as opposed to centralised (administrative) and blockchain-based (algorithmic) identifier systems: **Architectural types of Identity Systems**; original by [Phil Windley](https://www.windley.com/archives/2020/09/the_architecture_of_identity_systems.shtml) 
+Autonomic Identifiers have been pretty well described in this piece as opposed to centralised (administrative) and blockchain-based (algorithmic) identifier systems: **Architectural types of Identity Systems**; original by Phil Windley in this [article](https://www.windley.com/archives/2020/09/the_architecture_of_identity_systems.shtml). \
+
+A summarizing comparison table might say more than a hundred words:
+
+![](https://hackmd.io/_uploads/HyOi3r81j.png)
