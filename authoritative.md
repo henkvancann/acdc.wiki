@@ -3,7 +3,7 @@ Established control [authority](authority) over an identifier, that has received
 Also used to describe [PKI](PKI) key pairs that have this feature.
 
 ## Four A’s of secure data control
-1. Author: creator, source-of-truth 
+1. Author: creator, [source-of-truth](source-of-truth) 
 2. Authentic: provable origin, [root-of-trust](root-of-trust) 
 3. Authorized: consent, [loci-of-control](loci-of-control) 
 4. **Authoritative: accurate, reputable**
