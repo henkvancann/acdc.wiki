@@ -1,2 +1,2 @@
 ## Definition
-A unique entity. Typically represented with a unique identifier.
+A unique entity. Typically represented by a unique [identifier](identifier).
