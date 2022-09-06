@@ -5,4 +5,7 @@ Paraphrased by @henkvancann based on [source](https://github.com/WebOfTrust/ietf
 ## Reuse
 The [SAID](SAID) of a given variant is useful even when it is not the SAID of the variant the [Issuer](issuer) signed because during graduated disclosure the [Discloser](discloser) MAY choose to sign that given variant to fulfil a given step in an IPEX graduated disclosure transaction. 
 
+## Rule
+The disclosure performed by a presentation exchange MAY be [graduated](graduated-disclosure) and MAY be [contractually](contractually-protected-disclosure) protected.
+
 {TBW check prio 1}
