@@ -8,4 +8,4 @@ In a bitcoin network, by default, there are a maximum of 117 incoming TCP connec
 Eclipse attacks are possible because nodes within the network are unable to connect with all other nodes and can connect with a limited number of neighboring nodes. This limitation might make it seem convenient for attackers to isolate a node from the rest of the network, but it is not an easy task. \
 More at [Source GeeksforGeeks](https://www.geeksforgeeks.org/what-is-an-eclipse-attack/)
 
-<img="https://hackmd.io/_uploads/B1uNi0Egi.png" alt="working of an eclipse attack" width="400")
+<img src="https://hackmd.io/_uploads/B1uNi0Egi.png" alt="working of an eclipse attack" width="400")
