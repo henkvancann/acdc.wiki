@@ -9,3 +9,7 @@ Eclipse attacks are possible because nodes within the network are unable to conn
 More at [Source GeeksforGeeks](https://www.geeksforgeeks.org/what-is-an-eclipse-attack/)
 
 <img src=https://hackmd.io/_uploads/B1uNi0Egi.png alt="working of an eclipse attack" width="400">
+
+## KERI related
+The only attack on KERI possible is an eclipse attack, so the larger your watcher network reach is the better your protection from this type of attack. The only limitation is a resource constraint.\
+Source Phil Feairheller & Samuel Smith.
