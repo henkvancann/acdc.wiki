@@ -1,5 +1,5 @@
 ## Definition
-most elaborate form of disclosure by an [IPEX](IPEX). Contractually protected disclosure includes both [chain-link confidential](chain-link-confidential) and [contingent disclosure](contingent-disclosure).\
+most elaborate form of disclosure by an [IPEX](IPEX). Contractually protected disclosure includes both [chain-link confidential](chain-link-confidentiality) and [contingent disclosure](contingent-disclosure).\
 Paraphrased by @henkvancann based on [source](https://github.com/WebOfTrust/ietf-ipex/blob/main/draft-ssmith-ipex.md#discussion)
 
 ## Relation
