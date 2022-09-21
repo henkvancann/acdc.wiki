@@ -1,5 +1,8 @@
 ## See
-ESSIF-lab definition of _[validate](https://essif-lab.github.io/framework/docs/essifLab-glossary#validate)_. Although this definition is very general, in the KERI/ACDC vocabulary 'validate' currently has diverse meanings extending the one of eSSIF-lab.
+ESSIF-lab definition of _[validate](https://essif-lab.github.io/framework/docs/essifLab-glossary#validate)_. Although this definition is very general, in the KERI/ACDC vocabulary 'validate' currently has extra diverse meanings extending the one of eSSIF-lab, such as
+- evaluate
+- [verify](verify)
+Conversely, [validator](validator) and [verifier](verifier) have been clearly outlined in the WebofTrust vocabulary.
 
 ## Related eSSIF-lab definitions
 - _[verify](https://essif-lab.github.io/framework/docs/essifLab-glossary#verify)_ definition is in sync with the definition in the KERI/ACDC vocabulary
