@@ -1,0 +1,10 @@
+## Definition
+
+When people refer to a registry, they usually mean a specific instance, within a multi-tenant registry. E.g. [Docker Hub](https://hub.docker.com/) is a multi-tenant registry, where there’s a set of [official / public images](https://docs.docker.com/docker-hub/official_images/).
+
+## Unique Registries
+
+A unique registry can be referenced in one of two ways, by [namespace](namespace), or by [domain](domain).
+
+<img src="https://hackmd.io/_uploads/HyXBDKbGi.png" width="400">
+
