@@ -7,5 +7,9 @@ ACDCs and SAIDS eliminated the need for a centrally controlled namespace registr
 ## KERI related and ToIP definitions
 From our vocabulary that contains the term "[Public verifiable credential registry](public-verifiable-credential-registry)" there's follow-up on ToIP definitions like []() 
 
-## Comparison
-[](https://www.syntio.net/en/labs-musings/schema-registry-comparison/)
+## Comparison and explanation
+[Syntio](https://www.syntio.net/en/labs-musings/schema-registry-comparison/) comparison of (old-school?) centralized schema registries.
+
+This source has conceptual explanations in diagrams like the one below and code examples. However, **be aware that ACDC solves this in a different way** with [Verifiable data structures](VDS).
+
+<img="https://hackmd.io/_uploads/H1CE6FZfo.png" width="500">
