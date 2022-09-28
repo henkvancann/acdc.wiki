@@ -1,5 +1,5 @@
 ## Definition
-Central registry for credential schemas based on namespaces. 
+Central [registry](registry) for credential schemas based on namespaces. 
 
 ## ACDC related
 ACDCs and SAIDS eliminated the need for a centrally controlled namespace registry for credential schemas.
