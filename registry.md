@@ -8,6 +8,8 @@ A unique registry can be referenced in one of two ways, by [namespace](namespace
 
 <img src="https://hackmd.io/_uploads/HyXBDKbGi.png" width="400">
 
+[Source](https://stevelasker.blog/2020/02/17/registry-namespace-repo-names/)
+
 ## ACDC related
 ACDCs and SAIDS eliminated the need for a centrally controlled namespace registry for credential schemas. [schema registry](schema-registry).
 
