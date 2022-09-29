@@ -2,4 +2,4 @@ In [formal language theory](https://en.wikipedia.org/wiki/Formal_language) and [
 More on source [Wikipedia page](https://en.wikipedia.org/wiki/Concatenation)
 
 ## KERI related
-In CESR Concatenation is  property of [Composability](composability); it is associative and may be applied to any two [primitives](primitives) or any two groups or sets of concatenated primitives.
+In CESR Concatenation is an important property of CESR's [Composability](composability); it is associative and may be applied to any two [primitives](primitives) or any two groups or sets of concatenated primitives.
