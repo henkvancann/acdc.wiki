@@ -4,4 +4,4 @@ In [telecommunications](https://en.wikipedia.org/wiki/Telecommunications) and [c
 More on source [Wikipedia-page](https://en.wikipedia.org/wiki/Multiplexing)
 
 ## CESR related
-Because of [count codes](count-code) and the [composability]() - and concatenation property in CESR, [pipelining](pipelining) is possible, which then uses _multiplexing_ (combining [self-framing](self-framing) primitives) and _de-multiplexing_ (unravelling self-framing [primitives](primitives)).
+Because of [count codes](count-code) and the [composability]() - and [concatenation](concatenation) property in CESR, [pipelining](pipelining) is possible, which then uses _multiplexing_ (combining [self-framing](self-framing) primitives) and _de-multiplexing_ (unravelling self-framing [primitives](primitives)).
