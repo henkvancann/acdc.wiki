@@ -1,7 +1,7 @@
 ## Definition
 Is a type of Establishment Event, it's the first event that establishes an identifier. \
 (_SamMSmith_)\
-Establishment Event that provides the incepting information needed to derive an [AID] and establish its initial key-state.\
+Establishment Event that provides the incepting information needed to derive an [AID](AID) and establish its initial key-state.\
 Source [Sam Smith](https://github.com/WebOfTrust/ietf-keri/blob/main/draft-ssmith-keri.md#basic-terminology)
 
 ### Inception Statement
