@@ -6,8 +6,8 @@ The main reason is that we want to minimize what needs to be put in the client o
 
 ## Background
 On a small set of activities that need to be protected in infrastructure for key management
-                - key pair creation
-                - key pair storage
-                - event generating 
-                - event signing
-                - event verification
+- key pair creation
+- key pair storage
+- event generating 
+- event signing
+- event verification
