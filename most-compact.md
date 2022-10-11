@@ -1,5 +1,5 @@
 ## Definition
-An ACDC that, for a given level of disclosure, is as compact as it can be which means
+An [ACDC](acdc) that, for a given level of disclosure, is as compact as it can be which means
 - it has the [SAID](said)s for each section that are not disclosed 
 - it has expanded sections that are disclosed 
 
