@@ -8,7 +8,6 @@ The extra a fully compact version has to offer over a [most compact](most-compac
 
 ## See
 [Fully (expanded)](fully-expanded) version of an ACDC\
-[Fully compact(ed)](fully-compact) version of an ACDC\
 [Most compact](most-compact) version of an ACDC.
 
 ## Analogy
