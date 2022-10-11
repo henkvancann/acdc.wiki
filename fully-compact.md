@@ -1,12 +1,14 @@
 ## definition
 The most compact form of an ACDC. This is the only signed variant of an ACDC and this signature is anchored in a transaction event log (TEL) for the ACDC.
-This is one valid choice for an ACDC's schema. 
-This form is the cornerstone of the graduated disclosure mechanism in ACDCs.
+This is one valid choice for an ACDC's schema. \
+This form is part of the graduated disclosure mechanism in ACDCs.
 
 ## Anchoring to the TEL
 
 ## See
-[most compact](most-compact) version
+[Fully (expanded)](fully-expanded) version of an ACDC\
+[Fully compact(ed)](fully-compact) version of an ACDC\
+[Most compact](most-compact) version of an ACDC.
 
 ## Analogy
 Turn an union inside-out: you only need to sign the core, and then the whole union (expanded version) would verify. You don't need to peel off all the rings of the union.
