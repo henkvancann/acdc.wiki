@@ -1,5 +1,11 @@
 ## Definition
-An ACDC that has only the [SAID](said)s signed on board to verify. If you choose to go for all the one-offs in the variant choices (blocks). It's the cornerstone of the graduated disclosure objective.
+An ACDC that, for a given level of disclosure, is as compact as it can be which means
+- it has the [SAID](said)s for each section that are not disclosed 
+- it has expanded sections that are disclosed 
+
+Multiple forms of a single ACDC can be called the "most compact" version given that each level of graduated disclosure will have a "most compacted" version. If all the blocks are expanded of a most compact version then it becomes fully expanded. If all the blocks are replaced with SAIDs then it becomes fully compacted. 
+
+This form is a part of the graduated disclosure objective.
 
 ## See also
 [Fully (expanded)](fully-expanded) version of an ACDC\
