@@ -1,5 +1,5 @@
 ## definition
-a valid choice for a schema. It fits in the graduated disclosure objective.
+a valid choice for a schema. It's the cornerstone of the graduated disclosure objective.
 
 ## Anchoring to the TEL
 
