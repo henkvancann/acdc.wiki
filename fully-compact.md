@@ -12,5 +12,5 @@ The extra a fully compact version has to offer over a [most compact](most-compac
 [Most compact](most-compact) version of an ACDC.
 
 ## Analogy
-Turn an union inside-out: you only need to sign the core, and then the whole union (expanded version) would verify. You don't need to peel off all the rings of the union.
+Turn an onion inside-out: you only need to sign the core, and then the whole onion (expanded version) would verify. You don't need to peel off all the rings of the onion.
 
