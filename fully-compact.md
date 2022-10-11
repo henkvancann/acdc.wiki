@@ -1,5 +1,7 @@
 ## definition
-a valid choice for a schema. It's the cornerstone of the graduated disclosure objective.
+The most compact form of an ACDC. This is the only signed variant of an ACDC and this signature is anchored in a transaction event log (TEL) for the ACDC.
+This is one valid choice for an ACDC's schema. 
+This form is the cornerstone of the graduated disclosure mechanism in ACDCs.
 
 ## Anchoring to the TEL
 
