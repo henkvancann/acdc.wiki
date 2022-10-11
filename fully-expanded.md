@@ -1,5 +1,7 @@
 ## Definition
-The most user-friendly version of the credential. It doesn't need to be signed.
+The most user-friendly version of the ACDC credential. It doesn't need to be signed. However, it's still part 
+of the graduated disclosure objective.
+
 
 ## See also
 [Fully (expanded)](fully-expanded) version of an ACDC\
