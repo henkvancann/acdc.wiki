@@ -1,5 +1,5 @@
 ## Definition
-The most user-friendly version of the credential
+The most user-friendly version of the credential. It doesn't need to be signed.
 
 ## See also
 [Fully (expanded)](fully-expanded) version of an ACDC\
