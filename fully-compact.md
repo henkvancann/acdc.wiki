@@ -12,5 +12,7 @@ The extra a fully compact version has to offer over a [most compact](most-compac
 [Most compact](most-compact) version of an ACDC.
 
 ## Analogy
-Turn an onion inside-out: you only need to sign the core, and then the whole onion (expanded version) would verify. You don't need to peel off all the rings of the onion.
+Turn an onion inside-out: you only need to sign the core (most compact), and then the whole onion (expanded version) would verify. The complete (expanded) union is the most user friendly information bulb you can get, and you don't need to peel off all the rings of the onion to securely attribute _all_ the information to the controller of the [SAID](said) that signed the core.
+
+You can present any version of the union you like: a stripped one to the core, a stripped one to the fully compact extent and the whole thing. And this symbolizes the main reason why we are doing this: offer a graduated disclosure mechanism never seen before in the SSI field.
 
