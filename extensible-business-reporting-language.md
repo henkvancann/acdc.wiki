@@ -7,4 +7,5 @@ XBRL provides a language in which reporting terms can be authoritatively defined
 [Source](https://www.xbrl.org/the-standard/what/an-introduction-to-xbrl/)
 
 ## Technical
-XBRL stands for **eXtensible Business Reporting Language**. It is one of a family of “XML” languages which is becoming a standard means of communicating information between businesses and on the internet.
+XBRL stands for **eXtensible Business Reporting Language**. It is one of a family of “XML” languages which is becoming a standard means of communicating information between businesses and on the internet.\
+[Source](https://in.xbrl.org/about-us/what-is-xbrl/)
