@@ -9,11 +9,10 @@ The authentic web is the internet as a whole giant verifiable data structure. Al
 
 ## Scalability of Key state at rest
 
-- You can append to any part of the [graph](graph)
+- You can append to any part of the (directed-acyclic) [graph](directed-acyclic-graph)
 - You can hop into the graph to verify any fragment of the graph
 - I don't have to signed the data, I just have to sign hashes
 - Every tree that gets integrated in this giant graph-forest has its own [Root of Trust](root-of-trust)
 
 ## KERI related
 KERI solves all hard problems of the authentic web in a scalable manner.
-
