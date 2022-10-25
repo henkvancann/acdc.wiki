@@ -8,6 +8,10 @@ In KERI "security first" approach Authenticity includes _technical integrity_ of
 For KERI integrity as an assessment of the substance or the content itself does not fall within its narrow definition. 
 **Our criterium is cryptographic verifiability**. Once you can't verify, for KERI this type of non-technical integrity is not included in `integrity`.
 
-## ToIP discussion
+## ToIP related
 On today's Technology Architecture TF call,..., we defined authenticity to include integrity.\
 [Source ToIP issue 10](https://github.com/trustoverip/TechArch/issues/10)
+
+[message integrity](https://github.com/trustoverip/TechArch/issues/10) seems to be included in `technical integrity`.
+
+The further separation of Authenticity and Integrity in the ToIP glossary can be largely adopted by KERI? {TBW}
