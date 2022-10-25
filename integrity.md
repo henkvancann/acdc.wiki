@@ -1,5 +1,5 @@
 ## Definition
-In KERI "security first" approach Authenticity includes _technical integrity_ of data involved. This includes:
+In KERI's "security first" approach Authenticity includes _technical integrity_ of data involved. This includes:
 1. [internal consistency](internal-inconsistency)
 2. external consistency or [duplicity](duplicity) evident
 3. [non-repudiation](non-repudiable) 
