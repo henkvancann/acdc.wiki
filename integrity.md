@@ -24,7 +24,7 @@ On today's Technology Architecture TF call,..., we defined authenticity to inclu
 The further separation of Authenticity and Integrity in the ToIP glossary can be largely adopted by KERI? {TBW}
 
 ## See also
-[verified integrity](verified-integrity)
+[verified integrity](verified-integrity)\
 [(complementary) integrity verification](complementary-integrity-verification)
 
 *Validation in relation to integrity, in KERI's view would be an assessment of what's been verified before; in a certain context from a certain angle. And this mechanism is too close to _veracity judgement_, to be an objective verdict over integrity of data.
