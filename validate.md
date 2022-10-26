@@ -4,7 +4,7 @@ ESSIF-lab definition of _[validate](https://essif-lab.github.io/framework/docs/e
 - evaluate
 - [verify](verify)
 
-Conversely, [validator](validator) and [verifier](verifier) have been clearly outlined in the WebofTrust vocabulary.
+In contrast, [validator](validator) and [verifier](verifier) have been clearly outlined in the WebofTrust vocabulary.
 
 ## Related eSSIF-lab definitions
 - _[verify](https://essif-lab.github.io/framework/docs/essifLab-glossary#verify)_ definition is in sync with the definition in the KERI/ACDC vocabulary
