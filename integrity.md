@@ -13,7 +13,7 @@ The integrity of streaming data in [CESR](composable-event-streaming-representat
 A side-benefit of how integrity is implemented in KERI is [non-repudiation](non-repudiable) - done via a crypto-hash verification via the signer's public key - is not inherent in the meaning of integrity.
 
 Furthermore for KERI integrity, as an assessment of the substance or the content itself, does not fall within its narrow definition. 
-**Our criterium is cryptographic verifiability**. Once you can't verify, for KERI this type of non-technical integrity is not included in `integrity`. For the same reason we wouldn't use [validation](validator)* as a mechanism to prove integrity.
+**Our criterium is cryptographic verifiability**. Once you can't verify, for KERI this type of non-technical integrity is not included in `integrity`. For the same reason we wouldn't use [validation](validate)* as a mechanism to prove integrity.
 
 ## ToIP related
 On today's Technology Architecture TF call,..., we defined authenticity to include integrity.\
