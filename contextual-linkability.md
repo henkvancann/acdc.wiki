@@ -8,8 +8,6 @@ More at [source](https://www.linddun.org/linkability)
 
 [Contractually protected disclosure](contractually-protected-disclosure) is the primary defense against contextual linkability.
 
-{TBW1}
-
 ## Example
 Cameras in stores are already able to identify you due to the extremely high prevalence of modern security systems who do facial recognition or mobile device ping recognition on each person entering the premises of a store. In the context of you buying stuff in their store they can capture data linked to you and then go and sell your data to third parties since there is an implicit grant of permission to use the data and also since there are no legal constraints on the distribution of that data.
 
