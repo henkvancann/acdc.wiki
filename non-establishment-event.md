@@ -8,9 +8,10 @@ sequence with the verifiable authoritative establishment events.
 
 A non-establishment event is a key event that does not change the current key-state for an AID. 
 
+Source [KERI Whitepaper Section 7.22 page 46](https://github.com/SmithSamuelM/Papers/blob/master/whitepapers/KERI_WP_2.x.web.pdf)\
+Source [Sam Smith](https://github.com/WebOfTrust/ietf-keri/blob/main/draft-ssmith-keri.md#basic-terminology)
+
 ## Made easier
 A non-establishment event is a key event that does not change the current key-state for an [identifier](identifier). The event (only) ties or anchors digital data to the [key event log](key-event-log) of the identifier.\
 _(@henkvancann)_
 
-Source [KERI Whitepaper Section 7.22 page 46](https://github.com/SmithSamuelM/Papers/blob/master/whitepapers/KERI_WP_2.x.web.pdf)\
-Source [Sam Smith](https://github.com/WebOfTrust/ietf-keri/blob/main/draft-ssmith-keri.md#basic-terminology)
