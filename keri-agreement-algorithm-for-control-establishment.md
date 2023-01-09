@@ -2,7 +2,7 @@ Agreement on an event in a key event log [KEL](KEL) means each [witness](witness
 
 Control establishment means that the set of agreeing witnesses along with the controller, of the identifier and associated keypairs, create a verifiable way to establish control authority for an identifier by reading all of the events in the KEL that have been agreed upon by the witnesses and the controller.
 
-Acronyms: 'KA<sup>2</sup>CE' '[KA2CE](KA2CE)' and `[KAACE](KAACE)`. 
+Acronyms: 'KA<sup>2</sup>CE' '[KA2CE](KA2CE)' and `[KAACE]`. 
 
 # Whitepaper definition:
 Agreement with KA2CE is as follows:
