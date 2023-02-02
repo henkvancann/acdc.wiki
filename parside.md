@@ -22,6 +22,7 @@ Source Cesride: meeting Feb 2 2023 notes
 - [Version code](version-code)
 - [Version string](version-string)
 - [Strip parameter](strip-parameter)
+- [Cesride](cesride)
 
 Source Cesride: meeting Feb 2 2023
 
