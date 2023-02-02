@@ -14,7 +14,7 @@ Source Cesride: meeting Feb 2 2023 notes
 
 > Cesride parses the CESR primitives
 
-> Parside parses the group codes
+> Parside parses the [group codes](group-code)
 
 | TBW |
 
