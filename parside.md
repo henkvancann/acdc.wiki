@@ -4,8 +4,16 @@ Sam Smith suggested for Parside to not iterate stuff, only parse chunks delimite
 ## Background
 CESR primitives are self-framing (which is relatively new). That means that you can construct your parser modually. We can dispatch the parsing of the stream to an entity. The [strip parameter](strip-parameter) tells us what part will be parsed be which code.
 
-CESR parses the ...
-Parside parses ...
+## Design ideas Feb 2023
+1. Parside should be concerned with parsing group codes, [cesride](cesride) concerned with prasing primitives
+2. Parside will contain a [count code](count-code) at the beginning of the stream, each cesr primitive is self framing, JSON is not; hence the [Version string](version-string).
+3. Parside could "load" the tables it supports for dynamically loaded code tables
+4. Parside could look at how/if we can return an interator/generator
+
+Source Cesride: meeting Feb 2 2023 notes
+
+> Cesride parses the ...
+> Parside parses ...
 
 | TBW |
 
