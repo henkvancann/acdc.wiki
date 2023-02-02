@@ -13,6 +13,7 @@ Parside parses ...
 - [Version code](version-code)
 - [Version string](version-string)
 - [Strip parameter](strip-parameter)
+
 Source Cesride: meeting Feb 2 2023
 
 ## Working
